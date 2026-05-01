@@ -1,6 +1,6 @@
-# filesdiff
+# FilesDiff
 
-A terminal UI for comparing two directory trees. Walks both folders, matches files by relative path, and shows colored, syntax-highlighted line-level diffs for matching files. Apply changes from one side to the other, jump between hunks, open files in `$EDITOR`, filter by status, and more — all from the keyboard (or the mouse).
+A CLI tool for comparing two directory trees. Walks both folders, matches files by relative path, and shows colored, syntax-highlighted line-level diffs for matching files. Apply changes from one side to the other, jump between hunks, open files in `$EDITOR`, filter by status, and more — all from the keyboard (or the mouse).
 
 ## Install
 
